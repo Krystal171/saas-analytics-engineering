@@ -137,37 +137,6 @@ Future improvement:
 
 This project implements a CI/CD workflow using GitHub Actions, dbt Core, and Snowflake to validate analytics transformations and automate data quality testing.
 
-### CI/CD Architecture
-
-GitHub Repository
-       |
-       v
-Pull Request
-       |
-       v
-GitHub Actions — dbt parse
-       |
-       v
-Schema Isolation Validation
-       |
-       v
-Merge to Main
-       |
-       v
-Manual Snowflake Integration Workflow
-       |
-       v
-Snowflake Authentication (RSA Key Pair)
-       |
-       v
-Snowflake CI Schema
-       |
-       v
-dbt build (Models + Tests)
-       |
-       v
-Pipeline Success / Failure
-
 ### Key Features
 
 - **Automated validation:** GitHub Actions validates the dbt project when a Pull Request is created.
